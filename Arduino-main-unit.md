@@ -1,6 +1,6 @@
 ![20240604_112505](https://github.com/christianhermann/arduinocontrolunit/assets/89738195/1f36586d-8257-407d-bfda-e5a7f15f2912)
 
-The main unit consists of an Arduino Mega 2560, two LTC2465 Digital-to-analog converter, a DSUB25 plug and a 4pin plug.
+The Arduino main unit consists of an Arduino Mega 2560, two LTC2465 Digital-to-analog converter, a DSUB25 plug and a 4pin plug.
 
 ***
 
