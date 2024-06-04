@@ -1,3 +1,2 @@
-![20240604_112738](https://github.com/christianhermann/arduinocontrolunit/assets/89738195/1f6c041a-4ab8-4402-96ab-211507b004df)
-![20240604_112635](https://github.com/christianhermann/arduinocontrolunit/assets/89738195/db623455-3bed-426b-a435-e47e0703b62a)
-
+![20240604_112738](https://github.com/christianhermann/arduinocontrolunit/assets/89738195/7ffa299c-0c2e-406f-91b4-87b526cbb41e)
+![20240604_112635](https://github.com/christianhermann/arduinocontrolunit/assets/89738195/1aeca63f-fa6f-4052-b7b2-147ef47bff60)
